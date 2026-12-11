@@ -54,7 +54,7 @@ https://github.com/Eleanoryuan/interior-design-portfolio/blob/0de6e4f30a49bedaf1
 
 ## Contact
 
-📧 **Email:** keqinyuan616@gmail.com
+📧 **Email:** designer@eleanoryuanstudio.com
 💬 **WhatsApp:** +86  18112958665 
 
 *Available for project‑based collaboration worldwide. Feel free to reach out anytime.*
